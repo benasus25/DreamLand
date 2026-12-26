@@ -138,3 +138,6 @@ thumb
 sketch
 
 # End of https://www.gitignore.io/api/react,django
+
+# Local settings and secrets
+.env
